@@ -1,7 +1,7 @@
 # StockSelect
 基于价值面的选股
 
-[打开 A 股与港股通选股工作台](https://frankfish0806.github.io/StockSelect/)
+[打开 A 股与港股通选股工作台](https://frankyu0806.github.io/StockSelect/)
 
 网页可按市场、股票代码和筛选状态查询，提供逐年财务及分红明细、筛选结果 CSV 导出。股息率使用每个自然年的现金分红总额除以最近交易日的总市值，最近三个完整自然年均须达到中国十年期国债收益率加 3 个百分点。
 

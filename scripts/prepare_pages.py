@@ -11,7 +11,7 @@ from urllib.request import Request, urlopen
 from market_data import DIVIDEND_BASIS, save_snapshot, sync
 
 PAGES_DIR = Path(__file__).resolve().parents[1] / "docs"
-PUBLISHED_SNAPSHOT = "https://frankfish0806.github.io/StockSelect/snapshot.json"
+PUBLISHED_SNAPSHOT = "https://frankyu0806.github.io/StockSelect/snapshot.json"
 
 
 def validate_snapshot(snapshot):
